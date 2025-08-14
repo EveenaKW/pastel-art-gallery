@@ -1,0 +1,24 @@
+
+:root {
+  --lift-scale: 1.01;
+}
+.lift-on-hover {
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.lift-on-hover:hover {
+  transform: translateY(-2px) scale(var(--lift-scale));
+  box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+}
+.zoom-on-hover {
+  transition: transform .3s ease;
+}
+.zoom-on-hover:hover {
+  transform: scale(1.02);
+}
+.fade-in {
+  opacity: 0;
+  animation: fadeIn .6s ease forwards;
+}
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
